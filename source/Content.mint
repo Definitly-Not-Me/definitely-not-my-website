@@ -9,6 +9,7 @@ locale fr {
     <<#MARKDOWN En ce moment j'apprends la programmation et l'architecture des ordinateurs par moi-même. Dans mon temps libre
        j'aime aussi me faire doucher au basketball.
     MARKDOWN,
+  btn: { lang: "fr" },
   qa:
     {
       1 =>
@@ -68,6 +69,7 @@ locale en {
   aboutMe:
     <<#MARKDOWN Right now I'm learning programming and computer architecture on my own. In my free time, I also like to get wrecked at basketball.
       MARKDOWN,
+  btn: { lang: "en" },
   qa:
     {
       1 =>

@@ -57,49 +57,66 @@ component Main {
     }
   }
 
-  style body {
-    max-width: 80ch;
-    margin-inline: auto;
-    padding: 2rem 1.5rem;
-
+  style base {
     case Theme.mode {
       "light" =>
-        background: #EEE;
+        background: #e5e7eb;
         color: #333;
 
       =>
         background: #333;
         color: #FFF;
     }
+
+    button {
+      padding: 0.5rem 1.2em;
+      border-radius: 6px;
+      border: 1px solid #30363d;
+      cursor: pointer;
+      transition: background-color 0.5s, transform 0.15;
+      margin: 6px;
+
+      &:hover {
+        background-color: palegoldenrod;
+        transform: scale(1.1);
+      }
+    }
+  }
+
+  style content {
+    padding: 2rem 1.5rem;
+    margin-inline: auto;
+    font-size: 18px;
+    max-width: 80ch;
+  }
+
+  fun changeLang {
+    let lang =
+      case Locale.get() {
+        Just("fr") => "en"
+        Just("en") => "fr"
+        => "fr"
+      }
+
+    Locale.set(lang)
   }
 
   fun render : Html {
-    <div::fadeUp::body>
-      <button onClick={() { Theme.switch() }}>"🌗"</button>
+    <div::fadeUp::base>
+      <div::content>
+        <button onClick={() { Theme.switch() }} aria-label="">"🌗"</button>
 
-      <button
-        onClick={
-          () {
-            let lang =
-              case Locale.get() {
-                Just("fr") => "en"
-                Just("en") => "fr"
-                => "fr"
-              }
+        <button onClick={() { changeLang() }}>"🌎" + :btn.lang</button>
 
-            Locale.set(lang)
-          }
+        <h1>"Hello world"</h1>
+
+        for n, val of :qa {
+          <div>
+            <h4>val[0]</h4>
+            <p>val[1]</p>
+          </div>
         }
-      >"🌎" + "Change lang"</button>
-
-      <h1>"Hello world"</h1>
-
-      for n, val of :qa {
-        <div>
-          <h4>val[0]</h4>
-          <p>val[1]</p>
-        </div>
-      }
+      </div>
     </div>
   }
 }
