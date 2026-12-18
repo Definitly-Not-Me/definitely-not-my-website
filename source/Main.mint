@@ -38,26 +38,32 @@ component Footer {
   style border {
     padding: 1rem 2rem;
     text-align: center;
-    border-top: 5px dashed #8b949e;
+    border-top: 5px solid #8b949e;
     max-width: 70vw;
     margin: 10px auto;
 
     a {
-      color: #58a6ff;
       text-decoration: none;
       font-weight: bold;
-
-      &:hover {
-        text-decoration: underline;
-        color: #02b046;
-      }
     }
   }
 
   fun render : Html {
+    let mint =
+      <a href="mint-lang.com" style="margin-bottom: 0">
+        <Ui.Brand size={Ui.Size.Px(16)} icon={Ui.Icons.MINT} name="Mint"/>
+      </a>
+
+    let github =
+      <a href="github.com">
+        <Ui.Icon icon={Ui.Icons.MARK_GITHUB} size={Ui.Size.Px(20)}/>
+      </a>
+
     <div::border>
       <<#MARKDOWN
-      Made with [Mint](mint-lang.com/)🍃 -- commit [a099dec](github.com/Definitly-Not-Me/definitely-not-my-website)"
+      Made with  #{mint} -- commit [a099dec](github.com/Definitly-Not-Me/definitely-not-my-website)
+
+      #{github}
       MARKDOWN
     </div>
   }
@@ -133,15 +139,16 @@ component Main {
   fun render : Html {
     <div::fadeUp::base>
       <div::content>
-        <button onClick={() { Theme.switch() }} aria-label="">"🌗"</button>
+        <button onClick={() { Theme.switch() }} aria-label="change theme">"🌗"</button>
 
         <button onClick={() { changeLang() }}>"🌎" + :btn.lang</button>
 
         <h1><u>"Hello world!"</u></h1>
+        <section>:intro</section>
 
         for n, val of :qa {
           <div>
-            <h4>val[0]</h4>
+            <h3>val[0]</h3>
             <p>val[1]</p>
           </div>
         }
