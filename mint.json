@@ -5,7 +5,7 @@
     "head": "assets/head.html",
     "title": "definitlynotme",
     "meta": {
-      "viewport": "width=device-width, initial-scale=1, user-scalable=no",
+      "viewport": "width=device-width, initial-scale=1",
       "charset": "utf-8"
     }
   },
