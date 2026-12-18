@@ -34,6 +34,35 @@ component Content {
   }
 }
 
+component Footer {
+  style border {
+    padding: 1rem 2rem;
+    text-align: center;
+    border-top: 5px dashed #8b949e;
+    max-width: 70vw;
+    margin: 10px auto;
+
+    a {
+      color: #58a6ff;
+      text-decoration: none;
+      font-weight: bold;
+
+      &:hover {
+        text-decoration: underline;
+        color: #02b046;
+      }
+    }
+  }
+
+  fun render : Html {
+    <div::border>
+      <<#MARKDOWN
+      Made with [Mint](mint-lang.com/)🍃 -- commit [a099dec](github.com/Definitly-Not-Me/definitely-not-my-website)"
+      MARKDOWN
+    </div>
+  }
+}
+
 component Main {
   style fadeUp {
     opacity: 1;
@@ -108,7 +137,7 @@ component Main {
 
         <button onClick={() { changeLang() }}>"🌎" + :btn.lang</button>
 
-        <h1>"Hello world"</h1>
+        <h1><u>"Hello world!"</u></h1>
 
         for n, val of :qa {
           <div>
@@ -117,6 +146,8 @@ component Main {
           </div>
         }
       </div>
+
+      <Footer/>
     </div>
   }
 }
