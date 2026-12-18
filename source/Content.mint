@@ -21,7 +21,7 @@ locale fr {
         },
       2 =>
         {
-          <<#MARKDOWN C'est quoi ta tech stack actu
+          <<#MARKDOWN C'est quoi ta tech stack actu?
   MARKDOWN,
           <<#MARKDOWN Honnêtement je sais pas. Je suis encore en phase d'exploration
   Mais je suis un peu fluent en Python, un peu moins en C et j'arrive à lire du Javascript, Bash et Ocaml
@@ -31,19 +31,19 @@ locale fr {
         {
           <<#MARKDOWN Tu t'y connais en CAD?
   MARKDOWN,
-          <<#MARKDOWN Un peu
+          <<#MARKDOWN [Un peu](https://cad.onshape.com/documents/498e90aa6607b1931879af79/w/96fbd04e4aa4ddcf29ee406b/e/7ee7a88e4d385d0a59f18c59)
   MARKDOWN
         },
       4 =>
         {
           <<#MARKDOWN C'est quoi ton langage favori?
   MARKDOWN,
-          <<#MARKDOWN Je cherche encore actuellement.
+          <<#MARKDOWN Je cherche encore l'Élu.
   MARKDOWN
         },
       5 =>
         {
-          <<#MARKDOWN Quel genre de projets tu fais dans ton temps libre
+          <<#MARKDOWN Quel genre de projets tu fais dans ton temps libre?
   MARKDOWN,
           <<#MARKDOWN Généralement tout ce qui me permet d'explorer de nouveaux concepts en sciences informatiques (apprentissage automatique, programmation système, ...) et d'autres trucs pour le fun (ce site)
     MARKDOWN
@@ -64,7 +64,7 @@ locale en {
     <<#MARKDOWN Hi there!
     MARKDOWN,
   intro:
-    <<#MARKDOWN I'm JP, also known (nobody knows me lol) as @Definitly-Not-Me. I'm really passionate about all kind of science and mostly tech.
+    <<#MARKDOWN I'm JP, also known (nobody knows me lol) as @Definitly-Not-Me. I'm really passionate about all kinds of science and mostly tech.
       MARKDOWN,
   aboutMe:
     <<#MARKDOWN Right now I'm learning programming and computer architecture on my own. In my free time, I also like to get wrecked at basketball.
@@ -91,7 +91,7 @@ locale en {
         {
           <<#MARKDOWN Any CAD experience?
     MARKDOWN,
-          <<#MARKDOWN A little.
+          <<#MARKDOWN [A little](https://cad.onshape.com/documents/498e90aa6607b1931879af79/w/96fbd04e4aa4ddcf29ee406b/e/7ee7a88e4d385d0a59f18c59).
     MARKDOWN
         },
       4 =>
@@ -112,7 +112,7 @@ locale en {
         {
           <<#MARKDOWN How to contact you?
         MARKDOWN,
-          <<#MARKDOWN Put a salad in front of a mirror then shouts my name 3 times on a full moon a 29th of Frebruary.
+          <<#MARKDOWN Put a salad in front of a mirror then shout my name 3 times on a full moon the 29th of Frebruary.
         Or you can just send me an email :P
         MARKDOWN
         }
