@@ -50,20 +50,24 @@ component Footer {
 
   fun render : Html {
     let mint =
-      <a href="mint-lang.com" style="margin-bottom: 0">
+      <a href="https://mint-lang.com">
         <Ui.Brand size={Ui.Size.Px(16)} icon={Ui.Icons.MINT} name="Mint"/>
       </a>
 
     let github =
-      <a href="github.com">
-        <Ui.Icon icon={Ui.Icons.MARK_GITHUB} size={Ui.Size.Px(20)}/>
-      </a>
+      <Ui.Icon
+        icon={Ui.Icons.MARK_GITHUB}
+        size={Ui.Size.Px(20)}
+        href="https://github.com"
+        interactive={true}
+      />
 
     <div::border>
       <<#MARKDOWN
-      Made with  #{mint} -- commit [a099dec](github.com/Definitly-Not-Me/definitely-not-my-website)
+      Made with  #{mint} -- *commit [a099dec](github.com/Definitly-Not-Me/definitely-not-my-website)*
 
-      #{github}
+      #{github}\
+      ✉️   *j.paul.vodeme@proton.me*
       MARKDOWN
     </div>
   }
